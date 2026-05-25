@@ -23,18 +23,18 @@ Once your code changes are ready for commit, follow these commands from the WebS
 3. **Review automatically starts:**  
    git-lrc will automatically spin up a local server, and you can review the code comments from there.
 
-<img width="1032" height="907" alt="image" src="https://github.com/user-attachments/assets/dec14642-9c1e-4160-8ab7-ccdb9bf619c8" />
+<img width="873"  alt="image" src="https://github.com/user-attachments/assets/dec14642-9c1e-4160-8ab7-ccdb9bf619c8" />
 
 4. **Complete the review:**  
    Once reviewed, you can either continue with the commit or abort it—either from the review UI running on localhost or from the terminal itself.
 
-<img width="1747" height="948" alt="image" src="https://github.com/user-attachments/assets/c403f2b2-591a-4fe6-93ee-1dff710875e4" />
-
+<img width="873" alt="image" src="https://github.com/user-attachments/assets/c403f2b2-591a-4fe6-93ee-1dff710875e4" />
 
 
 ## Method 2: Using WebStorm's Git Tool
 
 WebStorm has Git tools integrated into the platform. If you're committing your changes using this option, here's the flow:
+
 <img width="497" height="735" alt="image" src="https://github.com/user-attachments/assets/1ab4c33e-c414-45b8-b5f7-0fd0e9332534" />
 
 1. **Start the review from terminal:**
